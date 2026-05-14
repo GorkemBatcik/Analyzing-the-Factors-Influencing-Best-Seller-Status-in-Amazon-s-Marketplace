@@ -1,0 +1,2 @@
+# Analyzing-the-Factors-Influencing-Best-Seller-Status-in-Amazon-s-Marketplace
+This study examines the main factors affecting the commercial success and “Best Seller” status of products in Amazon’s 2023 marketplace by using Amazon’s product dataset. The analysis mainly focuses on the relationship between cus- tomer ratings (stars), recent sales volume, and category-based price competitiveness with Best Seller status.
